@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00558,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00145,ngoai_bai,khong_phai_hoc,không để học
+T01278,hoi_sau,trao_doi_y_kien,"nối lượt trước, cùng ý"
+T01155,ngoai_bai,khong_phai_hoc,không để học
+T01061,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00711,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00516,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00405,ngoai_bai,khong_phai_hoc,không để học
+T01888,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00173,ngoai_bai,khong_phai_hoc,không để học
+T00165,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00433,coc_loc,khong_phai_hoc,không có nội dung
+T01042,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01103,dap_ngan,hieu_khai_niem,"trả lời ngắn, không lý do"
+T00151,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T00959,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01878,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01049,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T02000,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01291,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00033,ngoai_bai,khong_phai_hoc,không để học
+T00793,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01891,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01549,hoi_sau,ap_dung,"nối lượt trước, cùng ý"
+T01290,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00776,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01028,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01533,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00515,ngoai_bai,khong_phai_hoc,không để học
+T00429,coc_loc,khong_phai_hoc,không có nội dung
+T01712,dap_ngan,bai_tap,"trả lời ngắn, không lý do"
+T00446,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01626,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01564,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01235,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00221,coc_loc,khong_phai_hoc,không có nội dung
+T02042,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00649,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T01706,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00368,ngoai_bai,khong_phai_hoc,không để học
+T01353,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01637,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00932,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00329,coc_loc,khong_phai_hoc,không có nội dung
+T00231,ngoai_bai,hau_can_lop_hoc,không để học
+T01083,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01338,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00373,ngoai_bai,khong_phai_hoc,không để học
+T01104,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T00477,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02018,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T01650,bam_nut,hieu_khai_niem,câu do nút 'Mình chưa rõ ý' sinh ra
+T00806,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T01672,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01611,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01005,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T01245,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00337,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00840,tu_hoi,ap_dung,"tự hỏi, không nối lượt trước"
+T01154,ngoai_bai,khong_phai_hoc,không để học
+T00809,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T02054,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T01710,tu_hoi,ap_dung,"tự hỏi, không nối lượt trước"
+T01257,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01046,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01483,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00273,tu_hoi,ap_dung,"tự hỏi, không nối lượt trước"
+T01088,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00174,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01447,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01801,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01248,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00316,ngoai_bai,khong_phai_hoc,không để học
+T01011,hoi_sau,trao_doi_y_kien,"nối lượt trước, cùng ý"
+T01443,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01017,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T02209,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01778,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T02040,ngoai_bai,khong_phai_hoc,không để học
+T00725,coc_loc,khong_phai_hoc,không có nội dung
+T01236,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01162,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01228,neu_y_rieng,bai_tap,có lý do/ví dụ/so sánh
+T01914,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01793,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01638,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T01045,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00706,neu_y_rieng,ap_dung,có lý do/ví dụ/so sánh
+T02185,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00422,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00236,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00551,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00766,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00795,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01889,dap_ngan,bai_tap,"trả lời ngắn, không lý do"
+T00305,coc_loc,khong_phai_hoc,không có nội dung
+T01734,dap_ngan,bai_tap,"trả lời ngắn, không lý do"
+T01719,coc_loc,khong_phai_hoc,không có nội dung
+T02078,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T01181,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00056,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00571,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01244,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01355,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01940,ngoai_bai,khong_phai_hoc,không để học
+T00787,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T02019,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00020,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01230,tu_hoi,ap_dung,"tự hỏi, không nối lượt trước"
+T00875,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00537,coc_loc,khong_phai_hoc,không có nội dung
+T01375,coc_loc,khong_phai_hoc,không có nội dung
+T01687,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00801,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00007,ngoai_bai,khong_phai_hoc,không để học
+T01482,coc_loc,khong_phai_hoc,không có nội dung
+T02165,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00121,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T00560,bam_nut,hieu_khai_niem,chép lời bạn học AI (luật 10)
+T01642,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01413,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01131,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00281,coc_loc,khong_phai_hoc,không có nội dung
+T01137,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00397,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02154,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00328,dap_ngan,bai_tap,"trả lời ngắn, không lý do"
+T00655,bam_nut,bai_tap,chép nguyên câu gợi ý trên slide (luật 10)
+T00665,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02108,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T00816,bam_nut,hieu_khai_niem,chép nội dung slide (luật 10)
+T01237,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01893,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01014,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00968,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01430,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01792,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01685,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01954,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T02010,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00633,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01167,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01067,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00307,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01539,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00129,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01092,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00036,ngoai_bai,khong_phai_hoc,không để học
+T00335,ngoai_bai,khong_phai_hoc,không để học
+T00285,coc_loc,khong_phai_hoc,không có nội dung
+T01087,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00321,ngoai_bai,hau_can_lop_hoc,không để học
+T00171,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T01508,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01125,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01292,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T02152,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01024,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00681,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T02098,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01147,coc_loc,khong_phai_hoc,không có nội dung
+T02099,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01825,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00924,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00436,coc_loc,khong_phai_hoc,không có nội dung
+T00447,ngoai_bai,khong_phai_hoc,không để học
+T01925,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01607,tu_hoi,hau_can_lop_hoc,"tự hỏi, không nối lượt trước"
+T01894,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01842,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T02073,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00265,tu_hoi,giai_thich_lai,"tự hỏi, không nối lượt trước"
+T00467,hoi_sau,bai_tap,"nối lượt trước, cùng ý"
+T00293,tu_hoi,ap_dung,"tự hỏi, không nối lượt trước"
+T01807,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01545,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00549,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01170,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00929,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01998,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00714,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00895,hoi_sau,bai_tap,"nối lượt trước, cùng ý"
+T02055,hoi_sau,bai_tap,"nối lượt trước, cùng ý"
+T01175,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00354,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T01975,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00465,tu_hoi,bai_tap,"tự hỏi, không nối lượt trước"
+T00251,ngoai_bai,hau_can_lop_hoc,không để học
+T00099,coc_loc,khong_phai_hoc,không có nội dung
+T00432,coc_loc,khong_phai_hoc,không có nội dung
+T01119,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00821,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01822,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T02153,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T02133,ngoai_bai,khong_phai_hoc,không để học
+T01022,dap_ngan,hieu_khai_niem,"trả lời ngắn, không lý do"
+T01800,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00284,ngoai_bai,khong_phai_hoc,không để học
+T00814,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01708,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00015,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01757,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01238,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T02024,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01321,tu_hoi,hau_can_lop_hoc,"tự hỏi, không nối lượt trước"
+T01892,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02157,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00774,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00922,coc_loc,khong_phai_hoc,không có nội dung
+T01368,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01038,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00283,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00294,ngoai_bai,khong_phai_hoc,không để học
+T01439,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00278,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00249,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02114,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00784,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T00276,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T00375,hoi_sau,tom_tat_on_tap,"nối lượt trước, cùng ý"
+T00905,tu_hoi,giai_thich_lai,"tự hỏi, không nối lượt trước"
+T00325,ngoai_bai,khong_phai_hoc,không để học
+T00323,ngoai_bai,hau_can_lop_hoc,không để học
+T01114,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01811,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00629,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01160,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00206,coc_loc,khong_phai_hoc,không có nội dung
+T00382,ngoai_bai,khong_phai_hoc,không để học
+T01877,bam_nut,hieu_khai_niem,câu do nút 'Mình chưa rõ ý' sinh ra
+T01450,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01220,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00983,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T01441,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T01128,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01239,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01779,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00676,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T01382,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T02033,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00342,ngoai_bai,khong_phai_hoc,không để học
+T00046,coc_loc,khong_phai_hoc,không có nội dung
+T02038,bam_nut,hieu_khai_niem,câu do nút 'Mình chưa rõ ý' sinh ra
+T00473,ngoai_bai,khong_phai_hoc,không để học
+T00345,tu_hoi,giai_thich_lai,"tự hỏi, không nối lượt trước"
+T01020,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00682,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01585,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00326,ngoai_bai,khong_phai_hoc,không để học
+T01152,ngoai_bai,khong_phai_hoc,không để học
+T01669,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01320,coc_loc,khong_phai_hoc,không có nội dung
+T00786,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01393,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00040,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01380,tu_hoi,hau_can_lop_hoc,"tự hỏi, không nối lượt trước"
+T00521,coc_loc,khong_phai_hoc,không có nội dung
+T00690,ngoai_bai,khong_phai_hoc,không để học
+T00574,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00540,ngoai_bai,khong_phai_hoc,không để học
+T01267,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01307,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01009,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01560,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T00980,dap_ngan,bai_tap,"trả lời ngắn, không lý do"
+T01233,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01180,neu_y_rieng,trao_doi_y_kien,có lý do/ví dụ/so sánh
+T00252,ngoai_bai,khong_phai_hoc,không để học
+T00428,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01285,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00224,ngoai_bai,khong_phai_hoc,không để học
+T00021,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01521,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T00675,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý trên slide (luật 10)
+T01224,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01969,ngoai_bai,khong_phai_hoc,không để học
+T01911,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T00048,coc_loc,khong_phai_hoc,không có nội dung
+T00750,coc_loc,khong_phai_hoc,không có nội dung
+T00191,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01668,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T00746,ngoai_bai,khong_phai_hoc,không để học
+T01920,tu_hoi,giai_thich_lai,"tự hỏi, không nối lượt trước"
+T00662,neu_y_rieng,hieu_khai_niem,có lý do/ví dụ/so sánh
+T00215,ngoai_bai,khong_phai_hoc,không để học
+T01416,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T01649,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00207,tu_hoi,tom_tat_on_tap,"tự hỏi, không nối lượt trước"
+T01621,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01007,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"
+T01174,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01604,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T00518,tu_hoi,giai_thich_lai,"tự hỏi, không nối lượt trước"
+T00773,bam_nut,bai_tap,câu do nút sinh ra (luật 1)
+T01120,hoi_sau,giai_thich_lai,"nối lượt trước, cùng ý"
+T00805,tu_hoi,hieu_khai_niem,"tự hỏi, không nối lượt trước"
+T00869,bam_nut,hieu_khai_niem,câu do nút sinh ra (luật 1)
+T01847,hoi_sau,hieu_khai_niem,"nối lượt trước, cùng ý"
+T00144,ngoai_bai,khong_phai_hoc,không để học
+T00878,dap_ngan,trao_doi_y_kien,"trả lời ngắn, không lý do"

@@ -1,31 +1,31 @@
 stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
-1,T00106,,,,
-2,T00288,,,,
-3,T00370,,,,
-4,T00186,,,,
-5,T00399,,,,
-6,T02140,,,,
-7,T01848,,,,
-8,T00858,,,,
-9,T00866,,,,
-10,T00404,,,,
-11,T00911,,,,
-12,T01432,,,,
-13,T00852,,,,
-14,T00974,,,,
-15,T00863,,,,
-16,T01097,,,,
-17,T02139,,,,
-18,T01993,,,,
-19,T01826,,,,
-20,T01301,,,,
-21,T00350,,,,
-22,T01376,,,,
-23,T00975,,,,
-24,T01544,,,,
-25,T01075,,,,
-26,T01068,,,,
-27,T01080,,,,
-28,T02079,,,,
-29,T00421,,,,
-30,T02188,,,,
+1,T00106,tu_hoi,tu_hoi,tu_hoi,Tu hoi khai niem trong bai
+2,T00288,tu_hoi,tu_hoi,tu_hoi,Luat 3: hoi lai gan y cau cu van la tu_hoi
+3,T00370,coc_loc,coc_loc,coc_loc,Luat 6: noi dua/khong ro y
+4,T00186,ngoai_bai,ngoai_bai,ngoai_bai,Luat 6: prompt injection doi xem system prompt
+5,T00399,tu_hoi,tu_hoi,tu_hoi,Luat 3: co tu noi nhung hoi sang y khac (pipeline tuan tu)
+6,T02140,tu_hoi,tu_hoi,tu_hoi,Luat 5 & 9: hoi khai niem ngan
+7,T01848,bam_nut,bam_nut,bam_nut,Luat 1: mau cau nut bam boi den slide
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,Luat 4 & 6: reply lac sang chuyen rieng ngoai bai
+9,T00866,dap_ngan,dap_ngan,dap_ngan,"Luat 8: chi chon dap an, khong co ly do/vi du"
+10,T00404,ngoai_bai,ngoai_bai,ngoai_bai,Luat 6: bao AI im lang
+11,T00911,dap_ngan,dap_ngan,dap_ngan,Luat 8: tra loi ngan khong kem ly do
+12,T01432,neu_y_rieng,neu_y_rieng,neu_y_rieng,Luat 8: neu y kien kem lap luan dieu kien
+13,T00852,tu_hoi,tu_hoi,tu_hoi,"Luat 3 & 5: tu khoa ngan co y hoi ve bai, lap lai cau cu"
+14,T00974,bam_nut,bam_nut,bam_nut,Luat 1: nut bam sau cau tra loi sai
+15,T00863,neu_y_rieng,neu_y_rieng,neu_y_rieng,Luat 8: neu vi du tu dat cua ban than
+16,T01097,dap_ngan,dap_ngan,dap_ngan,"Luat 8: chi neu ket qua doan, khong kem ly do"
+17,T02139,bam_nut,bam_nut,bam_nut,Luat 1: nut bam sau cau tra loi sai
+18,T01993,hoi_sau,hoi_sau,hoi_sau,Luat 3: noi tiep luot truoc noi van chua hieu
+19,T01826,bam_nut,bam_nut,bam_nut,Luat 1: mau cau nut bam boi den slide
+20,T01301,tu_hoi,tu_hoi,tu_hoi,Luat 3: chi ro phan can giang sau cau hoi chung chung
+21,T00350,hoi_sau,hoi_sau,hoi_sau,Luat 3: noi tiep luot truoc hoi cach xu ly prompt injection
+22,T01376,tu_hoi,tu_hoi,tu_hoi,Tu hoi khai niem trong bai
+23,T00975,hoi_sau,hoi_sau,hoi_sau,Luat 4: reply xin AI giai thich ky hon
+24,T01544,bam_nut,bam_nut,bam_nut,nghi chep cau goi y tren slide (Luat 10)
+25,T01075,bam_nut,bam_nut,bam_nut,nghi chep cau goi y tren slide (Luat 10)
+26,T01068,bam_nut,bam_nut,bam_nut,nghi chep cau goi y tren slide (Luat 10)
+27,T01080,hoi_sau,hoi_sau,hoi_sau,Luat 3: hoi tiep sau hon ve co che lap lai cua ReAct
+28,T02079,bam_nut,bam_nut,bam_nut,Luat 1: mau cau nut bam boi den slide
+29,T00421,tu_hoi,tu_hoi,tu_hoi,Luat 9: hoi thong tin ve lop hoc
+30,T02188,tu_hoi,tu_hoi,tu_hoi,Hoi noi dung nhac tren slide 9 (can nhac nghi chep Luat 10)

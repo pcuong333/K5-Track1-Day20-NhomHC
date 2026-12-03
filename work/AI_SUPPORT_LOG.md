@@ -1,5 +1,10 @@
 # AI Support Log
 
-| Chặng | Dùng AI để làm gì (công cụ, model) | AI sai, hời hợt hoặc bỏ sót ở đâu | Chúng tôi tự sửa hay tự quyết lại điều gì |
+Công cụ chính: **Claude Code (Claude Opus 5.5)**. Đối chiếu ở Chặng 2 dùng thêm **Gemini (Hydrogen, mức low)**.
+
+| Chặng | Dùng AI để làm gì | AI sai hoặc bỏ sót ở đâu | Chúng tôi sửa / quyết gì |
 |---|---|---|---|
-| | | | |
+| 1 | Đọc đề và data, đối chiếu ảnh dùng thử với cột trong data, viết script đếm nhịp, soạn nháp `1-product.md`. Các bước dùng thử app do người làm | (1) Đoán tin bấm nút có tiền tố "@Snoop": data có 0/423 tin như vậy. (2) Đoán log đo theo tốc độ 1.5×: chỉ 18/28.694 dòng có tốc độ khác 1. (3) Kiểm thiếu bước 4 (trả lời Naveen) | Ghi "@Snoop" thành phát hiện "app mới hơn data". Làm lại bước 4. Bỏ 26 tài khoản `dev`, `labcoach-k3` khỏi mọi số |
+| 2 | Lọc tài khoản, tính 5 ngã rẽ, metric, retention, kiểm tay 10 cặp, dựng dashboard. Gemini trả lời 2 câu hỏi đối chiếu | (1) Mẫu câu bắt "AI từ chối" quá rộng: 22,1%, đúng ra 11,3% tin tự viết. (2) Tử số và mẫu số lệch thời gian: 36,8%, đúng ra 34,9%. (3) Gemini lần 1 tự mở file đề, và chỉ bắt 2 mẫu câu nút | Sửa mẫu câu, mọi tỷ lệ cùng khoảng 07/10–30/11. Bỏ kết quả Gemini lần 1, chạy lại chỉ với data. Giữ `(không ghi)` vì đọc tin thấy là người học thật |
+| 3 | Dựng bộ B, gắn nhãn 300 tin và 30 tin trên phiếu, viết prompt v1/v2, script tính độ khớp. Nhãn tay 30 tin do hai người tự gắn, không dùng AI | (1) Chỉ bắt 2 mẫu câu nút, sót 142 tin bị động (chép câu gợi ý, nút "Mình chưa rõ ý"). (2) Luật 8 xếp nhầm T01180 thành `neu_y_rieng`. (3) Sai 2/30 tin trên phiếu vì đọc câu ngắn tách khỏi tin trước (T01301, T00350) | v1 khớp 28/30. v2 sửa luật nút và luật 8 nhưng vẫn 13/15 trên 15 tin sau. Không sửa prompt theo chính 15 tin dùng để đo. T01180: hai người xác nhận `dap_ngan` |
+| 4 | Phân nhóm, gom 174 tin của 4 pro user, gắn nhãn, chấm 20 câu trả lời của AI, soạn nháp `4-segments.md` | (1) Coi "nhắn nhiều" là "học sâu": HV2F457E có 49 tin nhưng chỉ 6% đào sâu. (2) Ghi sai "8/9 tin đào sâu trong ngày đầu": thật ra cả 9 tin nằm trong một phiên | Kết luận "chủ động chưa chắc là sâu". Mỗi insight dẫn mã tin từ ≥2 người. Mỗi người tự đọc lại 2 chân dung |
